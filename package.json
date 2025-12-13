@@ -1,0 +1,23 @@
+{
+  "name": "html-profile",
+  "version": "1.0.0",
+  "description": "My Sample Profile Site",
+  "homepage": "https://github.com/sainath1991/html-profile#readme",
+  "bugs": {
+    "url": "https://github.com/sainath1991/html-profile/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sainath1991/html-profile.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "netlify-cli": "^23.12.3"
+  }
+}
